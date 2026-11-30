@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pay and Play: check-in and payments for clubs and gyms</title>
-<meta name="description" content="QR check-in, member approvals, cash payments, passes and attendance reports for clubs and community gyms. Stripe card payments coming soon.">
+<meta name="description" content="QR check-in, member approvals, cash and card payments, passes and attendance reports for clubs and community gyms.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='13' font-weight='800' text-anchor='middle' fill='white'%3EPP%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -57,10 +57,9 @@ h2{font-size:clamp(26px,3.4vw,34px);line-height:1.2;letter-spacing:-.015em;margi
 .card p{color:var(--muted);font-size:15px}
 .icon{width:40px;height:40px;border-radius:10px;background:var(--brand-tint);color:var(--brand);display:grid;place-items:center;margin-bottom:14px}
 .icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.soon{margin-top:16px;background:var(--brand-tint);border-color:var(--brand-border)}
-.soon h3{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:20px}
-.soon p{max-width:46em}
-.tag{background:var(--brand);color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+.stripe{margin-top:16px;background:var(--brand-tint);border-color:var(--brand-border)}
+.stripe h3{font-size:20px}
+.stripe p{max-width:46em}
 .benefit{border-left:3px solid var(--brand);padding:4px 0 4px 18px}
 .benefit h3{font-size:17px;margin-bottom:4px}
 .benefit p{color:var(--muted);font-size:15px}
@@ -108,7 +107,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
     <div>
       <p class="eyebrow">For clubs and community gyms</p>
       <h1>Scan in. Settle up. Get on with it.</h1>
-      <p class="lead">Pay and Play handles member sign-ups, QR check-in, payments and attendance in one place, on the phones and tablets you already have. Card payments with Stripe are coming soon.</p>
+      <p class="lead">Pay and Play handles member sign-ups, QR check-in, cash and card payments, and attendance in one place, on the phones and tablets you already have.</p>
       <div class="actions">
         <a class="btn" href="#contact">Get in touch</a>
         <a class="btn alt" href="#features">See the features</a>
@@ -151,8 +150,8 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
       </div>
       <div class="card">
         <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 7a7 7 0 1 0 0 10M4 10h9M4 14h8"/></svg></div>
-        <h3>Cash payments and balances</h3>
-        <p>Record what's paid at the door. Missed payments carry over, top-ups sit as credit, and totals show by night, week and month.</p>
+        <h3>Payments and balances</h3>
+        <p>Record cash paid at the door, with card payments added automatically. Missed payments carry over, top-ups sit as credit, and totals show by night, week and month.</p>
       </div>
       <div class="card">
         <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v5h18v-5a2 2 0 0 1 0-4V7H3zM14 7v10"/></svg></div>
@@ -180,10 +179,10 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
         <p>Your name, logo, colour, groups and wording. Each club's records are kept separate from every other's.</p>
       </div>
     </div>
-    <div class="card soon">
+    <div class="card stripe">
       <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 10h18M7 15h4"/></svg></div>
-      <h3>Card payments with Stripe <span class="tag">Coming soon</span></h3>
-      <p>Members will be able to pay by card inside the app. Your club connects its own Stripe account, so the payments are made to your club. One-off payments in euro, alongside the cash you already take.</p>
+      <h3>Card payments with Stripe</h3>
+      <p>Members can top up their credit, or buy a pass or subscription, by card from the app. Your club sets up its own Stripe account from the settings page, and payments are made directly to it. Refunds and disputes are flagged for your staff to deal with. One-off payments in euro, alongside cash.</p>
     </div>
   </div>
 </section>
@@ -195,7 +194,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
     <p class="sub">What changes for your committee, your volunteers and your members.</p>
     <div class="benefits">
       <div class="benefit"><h3>Quicker at the door</h3><p>One scan replaces the sign-in sheet, and shows straight away who still owes.</p></div>
-      <div class="benefit"><h3>Cash that adds up</h3><p>Every payment has a date and the name of who took it, so the treasurer isn't chasing notes.</p></div>
+      <div class="benefit"><h3>Money that adds up</h3><p>Every payment is dated and shows who took it or that it was paid by card, so the treasurer isn't chasing notes.</p></div>
       <div class="benefit"><h3>Only approved members</h3><p>Pending and inactive members can't check in.</p></div>
       <div class="benefit"><h3>No new hardware</h3><p>It runs in the browser and can be added to a phone's home screen like an app.</p></div>
       <div class="benefit"><h3>Know what's busy</h3><p>Attendance by date and session helps you plan opening times and volunteers.</p></div>
